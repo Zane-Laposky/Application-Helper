@@ -1,0 +1,5 @@
+database/application_helper.db
+*.db
+database/application_helper.db
+*.db
+.env
